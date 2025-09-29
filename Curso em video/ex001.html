@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso em video.</title>
+</head>
+<style>
+    body {
+        background-color: rgb(26, 212, 212);
+        font: normal 20px arial;
+        color: white;
+    }
+</style>
+
+<body>
+    <h1>Olá, Mundo!</h1>
+    <p>Primeiro exemplo de HTML.</p>
+    <script>
+        // var nome = window.prompt('Qual é o seu nome?');
+        // var apelido = window.prompt('Qual é o seu apelido?');
+        // window.alert(`É um prazer te conhecer, `+nome+`!`);
+        // window.alert(`É um prazer, `+apelido+`!`);
+
+        // var n1 = Number(window.prompt('Digite um numero: '));
+        // var n2 = Number(window.prompt('Digite outro numero: '));
+        // var s = n1 + n2;
+        // window.alert('A soma dos valores é ' + s);//concatenação
+
+        // nome = 'Paimon';
+        // n = 100;
+        // comida = 'puddim';
+
+        // window.alert(`A ${nome} tem mais de ${n} amigos e adora comer ${comida} o dia inteiro!`)
+
+        nome = window.prompt('Qual é o seu nome?');
+
+        let nomeFormatado = nome.charAt(0).toUpperCase() + nome.slice(1).toLowerCase();
+        document.write(`<h1>Seu nome é ${nomeFormatado} e tem ${nome.length} letras.</h1><br>`);
+
+        // O que acontece aqui:
+
+        // nome.charAt(0).toUpperCase() → pega a primeira letra e transforma em maiúscula.
+
+        // nome.slice(1).toLowerCase() → pega o restante do nome (a partir da posição 1) e deixa em minúsculas.
+
+        // Concatenamos os dois e pronto: Primeira maiúscula + resto minúsculo.
+
+
+        document.write(`Seu nome em maiusculo seria: ${nome.toUpperCase()}<br>`);
+        document.write(`Seu nome em minusculo seria: ${nome.toLowerCase()}`)
+    </script>
+
+</body>
+
+</html>
